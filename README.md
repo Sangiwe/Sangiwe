@@ -1,88 +1,64 @@
-# Hi there 👋, I'm Sangiwe Nkwanyana
+<h1 align="center">Hi, I'm Sangiwe 👋</h1>
+<h3 align="center">Software Developer | Backend-Leaning Full-Stack | CAPACITI Software Development Programme</h3>
 
-### Full Stack Developer | CAPACITI Candidate | AI & Cybersecurity Enthusiast
+<p align="center">
+  I build full-stack and backend systems across Python, Java, Kotlin, and JavaScript — most recently a solo microservices trading platform with a self-hosted AI service. Currently in the workplace placement phase, looking for real-world dev experience.
+</p>
 
-Passionate about building practical software solutions, exploring Artificial Intelligence, and strengthening cybersecurity skills. I enjoy creating scalable applications, learning new technologies, and solving real-world problems through code.
-
----
-
-## 🚀 About Me
-
-- 💻 Full Stack Developer at CAPACITI
-- 🌍 Based in Johannesburg, South Africa
-- 🌱 Currently expanding my knowledge in Full Stack Development, Cybersecurity, and Artificial Intelligence
-- 🔍 Interested in Backend Development, Web Applications, AI Solutions, and Security Best Practices
-- 🎯 Focused on building impactful, user-centered software
-- 📚 Lifelong learner committed to continuous growth and innovation
+<p align="center">
+  <a href="https://www.linkedin.com/in/sangiwe" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://sangiwe-portfolio.netlify.app/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+  <a href="mailto:nokubongasangiwe@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+</p>
 
 ---
 
-## 🛠️ Tech Stack
+### 🛠️ Tech Stack
 
-### Languages
-- HTML5
-- CSS3
-- Java
-- JavaScript
-- Python
-- SQL
-
-### Frameworks & Tools
-- Django
-- Django REST Framework
-- Git & GitHub
-- MySQL
-- SQLite
-- REST APIs
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,java,kotlin,js,html,css&theme=dark" />
+</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=django,flask,nodejs,express,spring,react,tailwind,bootstrap&theme=dark" />
+</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,sqlite,redis,docker,git,github,postman&theme=dark" />
+</p>
 
 ---
 
-## 📌 Featured Project
+### 🚀 Featured Project
 
-### 📚 BOOKLY
+**[OpenEx 3.0](https://github.com/Sangiwe/openex-3)** — AI-Powered Crypto Exchange Simulator *(solo project)*
 
-A personal book-tracking REST API built with Django REST Framework.
+A microservices trading platform simulating a live crypto exchange, with real-time order book updates over WebSockets and a self-hosted LLM (Llama 3.2 via Ollama) instead of a third-party AI API.
 
-BOOKLY allows users to:
-- Manage their personal library
-- Track reading progress
-- Write and manage book reviews
-- Securely authenticate using JWT Authentication
-
-#### Technologies Used
-- Python
-- Django
-- Django REST Framework
-- Simple JWT
-- SQLite
-- PythonAnywhere
-
-#### Repository
-🔗 https://github.com/Sangiwe/BOOKLY
+`Kotlin` `Spring Boot` `Python/Flask` `React` `PostgreSQL` `Redis` `Docker` `WebSockets`
 
 ---
 
-## 📈 Professional Goals
+### 📌 Other Projects
 
-- Build production-ready full stack applications
-- Advance my cybersecurity knowledge and practical skills
-- Explore AI-powered solutions for real-world challenges
-- Contribute to open-source projects
-- Collaborate with developers and technology communities
-
----
-
-## 🤝 Let's Connect
-
-- LinkedIn: https://www.linkedin.com/in/sangiwe-nkwanyana/
-- Portfolio: https://sangiwe.github.io/
+| Project | Description | Stack |
+|---|---|---|
+| [DeskFlow](https://github.com/Sangiwe/DeskFlow) | Full-stack, role-based ticket management system | React · Node.js · Express · MongoDB · JWT |
+| [Enviro365](https://github.com/Sangiwe/enviro365) | Full-stack app built under assessment conditions, with tested business logic | Java · Spring Boot · React |
+| [Bookly API](https://github.com/Sangiwe/BOOKLY) | RESTful API for managing book collections & reviews | Python · Django REST Framework · JWT |
+| [Heart of Cornerstone](https://github.com/Sangiwe/heart-of-cornerstone) | Live marketing site for a Johannesburg charity thrift shop | React · Vite · Tailwind CSS |
 
 ---
 
-## 💡 Favorite Quote
+### 📊 GitHub Stats
 
-> "Continuous learning and consistent action create extraordinary results."
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Sangiwe&show_icons=true&theme=dark&hide_border=true&count_private=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sangiwe&layout=compact&theme=dark&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Sangiwe&theme=dark&hide_border=true" />
+</p>
 
 ---
 
-Thanks for visiting my profile! Feel free to explore my repositories and connect with me.
+<p align="center"><i>Open to workplace placement opportunities in software development.</i></p>
